@@ -6,10 +6,665 @@ Sections:
 	.data       type:data align:32
 	.bss        type:bss align:8
 
+mo_fighter/ft_mario/ft_mario_data.cpp:
+	.data       start:0x00000000 end:0x0000A068
+
+mo_fighter/ft_mario/ft_mario_rodata.cpp:
+	.rodata     start:0x00000000 end:0x000000A0
+
 global_destructor_chain.c:
 	.text       start:0x00000000 end:0x00000070
 	.dtors      start:0x00000000 end:0x00000008
 	.bss        start:0x00000000 end:0x00000004
+
+mo_fighter/ft_mario/ft_mario_bss.cpp:
+	.bss        start:0x00000008 end:0x00000410
+
+mo_fighter/ft_mario/ft_mario_main_constructor_0070.cpp:
+	.text       start:0x00000070 end:0x00001A70
+
+mo_fighter/ft_mario/ft_mario_vtable_flag_object_1a70.cpp:
+	.text       start:0x00001A70 end:0x00001AC4
+
+mo_fighter/ft_mario/ft_mario_delete_guard_1ac4.cpp:
+	.text       start:0x00001AC4 end:0x00001B20
+
+mo_fighter/ft_mario/ft_mario_delete_guard_1b20.cpp:
+	.text       start:0x00001B20 end:0x00001B60
+
+mo_fighter/ft_mario/ft_mario_gimmick_observer_dtor_1b60.cpp:
+	.text       start:0x00001B60 end:0x00001BC4
+
+mo_fighter/ft_mario/ft_mario_observer_wrappers_1bc4.cpp:
+	.text       start:0x00001BC4 end:0x000022B4
+
+mo_fighter/ft_mario/ft_mario_accessors_22b4.cpp:
+	.text       start:0x000022B4 end:0x000022BC
+
+mo_fighter/ft_mario/ft_mario_event_unit_bundle_22bc.cpp:
+	.text       start:0x000022BC end:0x00002754
+
+mo_fighter/ft_mario/ft_mario_early_resource_model_dtors_2754.cpp:
+	.text       start:0x00002754 end:0x00002A2C
+
+mo_fighter/ft_mario/ft_mario_module_constructor_2a2c.cpp:
+	.text       start:0x00002A2C end:0x00002BC8
+
+mo_fighter/ft_mario/ft_mario_early_module_dtors_2bc8.cpp:
+	.text       start:0x00002BC8 end:0x00003064
+
+mo_fighter/ft_mario/ft_mario_posture_collision_ctors_3064.cpp:
+	.text       start:0x00003064 end:0x00003138
+
+mo_fighter/ft_mario/ft_mario_posture_bundle_dtor_3138.cpp:
+	.text       start:0x00003138 end:0x000031B0
+
+mo_fighter/ft_mario/ft_mario_collision_attack_ctor_31b0.cpp:
+	.text       start:0x000031B0 end:0x00003274
+
+mo_fighter/ft_mario/ft_mario_collision_attack_dtor_3274.cpp:
+	.text       start:0x00003274 end:0x000032F8
+
+mo_fighter/ft_mario/ft_mario_collision_hit_ctor_32f8.cpp:
+	.text       start:0x000032F8 end:0x000033BC
+
+mo_fighter/ft_mario/ft_mario_collision_hit_dtor_33bc.cpp:
+	.text       start:0x000033BC end:0x00003440
+
+mo_fighter/ft_mario/ft_mario_shield_module_blocks_3440.cpp:
+	.text       start:0x00003440 end:0x00003708
+
+mo_fighter/ft_mario/ft_mario_cliff_module_block_3708.cpp:
+	.text       start:0x00003708 end:0x0000380C
+
+mo_fighter/ft_mario/ft_mario_cancel_module_blocks_380c.cpp:
+	.text       start:0x0000380C end:0x00003A5C
+
+mo_fighter/ft_mario/ft_mario_sound_module_block_3a5c.cpp:
+	.text       start:0x00003A5C end:0x00003B2C
+
+mo_fighter/ft_mario/ft_mario_module_blocks_3b2c.cpp:
+	.text       start:0x00003B2C end:0x0000417C
+
+mo_fighter/ft_mario/ft_mario_core_module_ctor_417c.cpp:
+	.text       start:0x0000417C end:0x00004504
+
+mo_fighter/ft_mario/ft_mario_module_dtor_chain_4504.cpp:
+	.text       start:0x00004504 end:0x00005324
+
+mo_fighter/ft_mario/ft_mario_secondary_module_ctor_5324.cpp:
+	.text       start:0x00005324 end:0x000056F4
+
+mo_fighter/ft_mario/ft_mario_secondary_module_dtors_56f4.cpp:
+	.text       start:0x000056F4 end:0x000059A8
+
+mo_fighter/ft_mario/ft_mario_article_workarea_ctor_59a8.cpp:
+	.text       start:0x000059A8 end:0x00005C44
+
+mo_fighter/ft_mario/ft_mario_delete_guards_5c44.cpp:
+	.text       start:0x00005C44 end:0x00005D04
+
+mo_fighter/ft_mario/ft_mario_core_module_dtor_5d04.cpp:
+	.text       start:0x00005D04 end:0x00006088
+
+mo_fighter/ft_mario/ft_mario_secondary_module_tail_dtors_6088.cpp:
+	.text       start:0x00006088 end:0x00006C5C
+
+mo_fighter/ft_mario/ft_mario_huge_flame_pool_dtors_6c5c.cpp:
+	.text       start:0x00006C5C end:0x00006DE0
+
+mo_fighter/ft_mario/ft_mario_large_article_dtor_6de0.cpp:
+	.text       start:0x00006DE0 end:0x000072EC
+
+mo_fighter/ft_mario/ft_mario_nested_article_dtors_72ec.cpp:
+	.text       start:0x000072EC end:0x00007754
+
+mo_fighter/ft_mario/ft_mario_fireball_pump_pool_dtors_7754.cpp:
+	.text       start:0x00007754 end:0x00007A28
+
+mo_fighter/ft_mario/ft_mario_article_helper_7a28.cpp:
+	.text       start:0x00007A28 end:0x00007AB8
+
+mo_fighter/ft_mario/ft_mario_fireball_pool_dtors_7ab8.cpp:
+	.text       start:0x00007AB8 end:0x00007C00
+
+mo_fighter/ft_mario/ft_mario_fireball_pool_dtor_7c00.cpp:
+	.text       start:0x00007C00 end:0x00007D88
+
+mo_fighter/ft_mario/ft_mario_mantle_pool_dtors_7d88.cpp:
+	.text       start:0x00007D88 end:0x00007E48
+
+mo_fighter/ft_mario/ft_mario_article_pool_dtors_7e48.cpp:
+	.text       start:0x00007E48 end:0x00008074
+
+mo_fighter/ft_mario/ft_mario_article_construct_dtors_8074.cpp:
+	.text       start:0x00008074 end:0x000083C0
+
+mo_fighter/ft_mario/ft_mario_article_construct_dtors_83c0.cpp:
+	.text       start:0x000083C0 end:0x00008870
+
+mo_fighter/ft_mario/ft_mario_article_destructor_chain_8870.cpp:
+	.text       start:0x00008870 end:0x00008B2C
+
+mo_fighter/ft_mario/ft_mario_article_event_cmd_8b2c.cpp:
+	.text       start:0x00008B2C end:0x00008CBC
+
+mo_fighter/ft_mario/ft_mario_article_event_helpers_8cbc.cpp:
+	.text       start:0x00008CBC end:0x00008E9C
+
+mo_fighter/ft_mario/ft_mario_article_destructor_chain_8e9c.cpp:
+	.text       start:0x00008E9C end:0x00009488
+
+mo_fighter/ft_mario/ft_mario_empty_9488.cpp:
+	.text       start:0x00009488 end:0x0000948C
+
+mo_fighter/ft_mario/ft_mario_article_table_dtors_948c.cpp:
+	.text       start:0x0000948C end:0x000097AC
+
+mo_fighter/ft_mario/ft_mario_status_callbacks_97ac.cpp:
+	.text       start:0x000097AC end:0x00009DE4
+
+mo_fighter/ft_mario/ft_mario_article_action_callbacks_9de4.cpp:
+	.text       start:0x00009DE4 end:0x0000A0B4
+
+mo_fighter/ft_mario/ft_mario_return_a0b4.cpp:
+	.text       start:0x0000A0B4 end:0x0000A0BC
+
+mo_fighter/ft_mario/ft_mario_pointer_table_a0bc.cpp:
+	.text       start:0x0000A0BC end:0x0000A184
+
+mo_fighter/ft_mario/ft_mario_empty_a184.cpp:
+	.text       start:0x0000A184 end:0x0000A188
+
+mo_fighter/ft_mario/ft_mario_table_dtors_a188.cpp:
+	.text       start:0x0000A188 end:0x0000A36C
+
+mo_fighter/ft_mario/ft_mario_event_observer_thunks_a36c.cpp:
+	.text       start:0x0000A36C end:0x0000A394
+
+mo_fighter/ft_mario/ft_mario_empty_a394.cpp:
+	.text       start:0x0000A394 end:0x0000A39C
+
+mo_fighter/ft_mario/ft_mario_action_wrappers_a39c.cpp:
+	.text       start:0x0000A39C end:0x0000A3D8
+
+mo_fighter/ft_mario/ft_mario_empty_a3d8.cpp:
+	.text       start:0x0000A3D8 end:0x0000A3E0
+
+mo_fighter/ft_mario/ft_mario_action_wrappers_a3e0.cpp:
+	.text       start:0x0000A3E0 end:0x0000A46C
+
+mo_fighter/ft_mario/ft_mario_empty_a46c.cpp:
+	.text       start:0x0000A46C end:0x0000A470
+
+mo_fighter/ft_mario/ft_mario_action_wrappers_a470.cpp:
+	.text       start:0x0000A470 end:0x0000A498
+
+mo_fighter/ft_mario/ft_mario_empty_a498.cpp:
+	.text       start:0x0000A498 end:0x0000A4EC
+
+mo_fighter/ft_mario/ft_mario_action_wrappers_a4ec.cpp:
+	.text       start:0x0000A4EC end:0x0000A514
+
+mo_fighter/ft_mario/ft_mario_accessors_a514.cpp:
+	.text       start:0x0000A514 end:0x0000A530
+
+mo_fighter/ft_mario/ft_mario_virtual_tail_a530.cpp:
+	.text       start:0x0000A530 end:0x0000A540
+
+mo_fighter/ft_mario/ft_mario_return_a540.cpp:
+	.text       start:0x0000A540 end:0x0000A548
+
+mo_fighter/ft_mario/ft_mario_accessors_a548.cpp:
+	.text       start:0x0000A548 end:0x0000A58C
+
+mo_fighter/ft_mario/ft_mario_huge_flame_arrays_a58c.cpp:
+	.text       start:0x0000A58C end:0x0000A63C
+
+mo_fighter/ft_mario/ft_mario_accessors_a63c.cpp:
+	.text       start:0x0000A63C end:0x0000A68C
+
+mo_fighter/ft_mario/ft_mario_article_vec_from_virtual_a68c.cpp:
+	.text       start:0x0000A68C end:0x0000A6EC
+
+mo_fighter/ft_mario/ft_mario_accessors_a6ec.cpp:
+	.text       start:0x0000A6EC end:0x0000A6F4
+
+mo_fighter/ft_mario/ft_mario_virtual_gate_a6f4.cpp:
+	.text       start:0x0000A6F4 end:0x0000A768
+
+mo_fighter/ft_mario/ft_mario_bitflags_a768.cpp:
+	.text       start:0x0000A768 end:0x0000A7C8
+
+mo_fighter/ft_mario/ft_mario_accessors_a7c8.cpp:
+	.text       start:0x0000A7C8 end:0x0000A7D0
+
+mo_fighter/ft_mario/ft_mario_float_ops_a7d0.cpp:
+	.text       start:0x0000A7D0 end:0x0000A840
+
+mo_fighter/ft_mario/ft_mario_arrays_a840.cpp:
+	.text       start:0x0000A840 end:0x0000A860
+
+mo_fighter/ft_mario/ft_mario_int_ops_a860.cpp:
+	.text       start:0x0000A860 end:0x0000A900
+
+mo_fighter/ft_mario/ft_mario_arrays_a900.cpp:
+	.text       start:0x0000A900 end:0x0000A928
+
+mo_fighter/ft_mario/ft_mario_table_triplets_a928.cpp:
+	.text       start:0x0000A928 end:0x0000AB5C
+
+mo_fighter/ft_mario/ft_mario_table_mode_accessors_ab5c.cpp:
+	.text       start:0x0000AB5C end:0x0000ACB0
+
+mo_fighter/ft_mario/ft_mario_article_command_resolver_acb0.cpp:
+	.text       start:0x0000ACB0 end:0x0000B224
+
+mo_fighter/ft_mario/ft_mario_article_slot_counts_b224.cpp:
+	.text       start:0x0000B224 end:0x0000B844
+
+mo_fighter/ft_mario/ft_mario_article_command_tail_b844.cpp:
+	.text       start:0x0000B844 end:0x0000BD3C
+
+mo_fighter/ft_mario/ft_mario_return_bd3c.cpp:
+	.text       start:0x0000BD3C end:0x0000BD44
+
+mo_fighter/ft_mario/ft_mario_accessors_bd44.cpp:
+	.text       start:0x0000BD44 end:0x0000BD88
+
+mo_fighter/ft_mario/ft_mario_accessors_bd88.cpp:
+	.text       start:0x0000BD88 end:0x0000BE6C
+
+mo_fighter/ft_mario/ft_mario_nested_dtors_be6c.cpp:
+	.text       start:0x0000BE6C end:0x0000CC18
+
+mo_fighter/ft_mario/ft_mario_empty_cc18.cpp:
+	.text       start:0x0000CC18 end:0x0000CC1C
+
+mo_fighter/ft_mario/ft_mario_vec_init_cc1c.cpp:
+	.text       start:0x0000CC1C end:0x0000CC54
+
+mo_fighter/ft_mario/ft_mario_vec2_cc54.cpp:
+	.text       start:0x0000CC54 end:0x0000CC68
+
+mo_fighter/ft_mario/ft_mario_vec_defaults_cc68.cpp:
+	.text       start:0x0000CC68 end:0x0000CD00
+
+mo_fighter/ft_mario/ft_mario_flags_cd00.cpp:
+	.text       start:0x0000CD00 end:0x0000CD30
+
+mo_fighter/ft_mario/ft_mario_pair_cd30.cpp:
+	.text       start:0x0000CD30 end:0x0000CD40
+
+mo_fighter/ft_mario/ft_mario_article_entry_ops_cd40.cpp:
+	.text       start:0x0000CD40 end:0x0000D328
+
+mo_fighter/ft_mario/ft_mario_empty_d328.cpp:
+	.text       start:0x0000D328 end:0x0000D32C
+
+mo_fighter/ft_mario/ft_mario_external_wrappers_d32c.cpp:
+	.text       start:0x0000D32C end:0x0000D364
+
+mo_fighter/ft_mario/ft_mario_return_d364.cpp:
+	.text       start:0x0000D364 end:0x0000D36C
+
+mo_fighter/ft_mario/ft_mario_callback_d36c.cpp:
+	.text       start:0x0000D36C end:0x0000D3AC
+
+mo_fighter/ft_mario/ft_mario_empty_d3ac.cpp:
+	.text       start:0x0000D3AC end:0x0000D3B0
+
+mo_fighter/ft_mario/ft_mario_index_access_d3b0.cpp:
+	.text       start:0x0000D3B0 end:0x0000D3C8
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d3c8.cpp:
+	.text       start:0x0000D3C8 end:0x0000D458
+
+mo_fighter/ft_mario/ft_mario_return_d458.cpp:
+	.text       start:0x0000D458 end:0x0000D460
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d460.cpp:
+	.text       start:0x0000D460 end:0x0000D494
+
+mo_fighter/ft_mario/ft_mario_empty_d494.cpp:
+	.text       start:0x0000D494 end:0x0000D498
+
+mo_fighter/ft_mario/ft_mario_index_access_d498.cpp:
+	.text       start:0x0000D498 end:0x0000D4B0
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d4b0.cpp:
+	.text       start:0x0000D4B0 end:0x0000D540
+
+mo_fighter/ft_mario/ft_mario_return_d540.cpp:
+	.text       start:0x0000D540 end:0x0000D548
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d548.cpp:
+	.text       start:0x0000D548 end:0x0000D57C
+
+mo_fighter/ft_mario/ft_mario_empty_d57c.cpp:
+	.text       start:0x0000D57C end:0x0000D580
+
+mo_fighter/ft_mario/ft_mario_index_access_d580.cpp:
+	.text       start:0x0000D580 end:0x0000D598
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d598.cpp:
+	.text       start:0x0000D598 end:0x0000D628
+
+mo_fighter/ft_mario/ft_mario_return_d628.cpp:
+	.text       start:0x0000D628 end:0x0000D630
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d630.cpp:
+	.text       start:0x0000D630 end:0x0000D664
+
+mo_fighter/ft_mario/ft_mario_empty_d664.cpp:
+	.text       start:0x0000D664 end:0x0000D668
+
+mo_fighter/ft_mario/ft_mario_index_access_d668.cpp:
+	.text       start:0x0000D668 end:0x0000D680
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d680.cpp:
+	.text       start:0x0000D680 end:0x0000D710
+
+mo_fighter/ft_mario/ft_mario_return_d710.cpp:
+	.text       start:0x0000D710 end:0x0000D718
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d718.cpp:
+	.text       start:0x0000D718 end:0x0000D74C
+
+mo_fighter/ft_mario/ft_mario_empty_d74c.cpp:
+	.text       start:0x0000D74C end:0x0000D750
+
+mo_fighter/ft_mario/ft_mario_index_access_d750.cpp:
+	.text       start:0x0000D750 end:0x0000D768
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d768.cpp:
+	.text       start:0x0000D768 end:0x0000D7F8
+
+mo_fighter/ft_mario/ft_mario_return_d7f8.cpp:
+	.text       start:0x0000D7F8 end:0x0000D800
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d800.cpp:
+	.text       start:0x0000D800 end:0x0000D834
+
+mo_fighter/ft_mario/ft_mario_empty_d834.cpp:
+	.text       start:0x0000D834 end:0x0000D838
+
+mo_fighter/ft_mario/ft_mario_index_access_d838.cpp:
+	.text       start:0x0000D838 end:0x0000D850
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d850.cpp:
+	.text       start:0x0000D850 end:0x0000D8E0
+
+mo_fighter/ft_mario/ft_mario_return_d8e0.cpp:
+	.text       start:0x0000D8E0 end:0x0000D8E8
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d8e8.cpp:
+	.text       start:0x0000D8E8 end:0x0000D91C
+
+mo_fighter/ft_mario/ft_mario_empty_d91c.cpp:
+	.text       start:0x0000D91C end:0x0000D920
+
+mo_fighter/ft_mario/ft_mario_index_access_d920.cpp:
+	.text       start:0x0000D920 end:0x0000D938
+
+mo_fighter/ft_mario/ft_mario_entry_insert_d938.cpp:
+	.text       start:0x0000D938 end:0x0000D9C8
+
+mo_fighter/ft_mario/ft_mario_return_d9c8.cpp:
+	.text       start:0x0000D9C8 end:0x0000D9D0
+
+mo_fighter/ft_mario/ft_mario_entry_callback_d9d0.cpp:
+	.text       start:0x0000D9D0 end:0x0000DA04
+
+mo_fighter/ft_mario/ft_mario_empty_da04.cpp:
+	.text       start:0x0000DA04 end:0x0000DA08
+
+mo_fighter/ft_mario/ft_mario_index_access_da08.cpp:
+	.text       start:0x0000DA08 end:0x0000DA20
+
+mo_fighter/ft_mario/ft_mario_entry_insert_da20.cpp:
+	.text       start:0x0000DA20 end:0x0000DAB0
+
+mo_fighter/ft_mario/ft_mario_return_dab0.cpp:
+	.text       start:0x0000DAB0 end:0x0000DAB8
+
+mo_fighter/ft_mario/ft_mario_copy_dab8.cpp:
+	.text       start:0x0000DAB8 end:0x0000DAC4
+
+mo_fighter/ft_mario/ft_mario_global_objects_dac4.cpp:
+	.text       start:0x0000DAC4 end:0x0000DF58
+	.ctors      start:0x00000000 end:0x00000004
+
+mo_fighter/ft_mario/ft_mario_thunks_df58.cpp:
+	.text       start:0x0000DF58 end:0x0000E0D0
+
+mo_fighter/ft_mario/ft_mario_empty_e0d0.cpp:
+	.text       start:0x0000E0D0 end:0x0000E110
+
+mo_fighter/ft_mario/ft_mario_delete_guard_e110.cpp:
+	.text       start:0x0000E110 end:0x0000E150
+
+mo_fighter/ft_mario/ft_mario_empty_e150.cpp:
+	.text       start:0x0000E150 end:0x0000E158
+
+mo_fighter/ft_mario/ft_mario_module_ratio_e158.cpp:
+	.text       start:0x0000E158 end:0x0000E32C
+	.ctors      start:0x00000004 end:0x00000008
+
+mo_fighter/ft_mario/ft_mario_delete_guard_e32c.cpp:
+	.text       start:0x0000E32C end:0x0000E36C
+
+mo_fighter/ft_mario/ft_mario_global_object_e36c.cpp:
+	.text       start:0x0000E36C end:0x0000E3C4
+	.ctors      start:0x00000008 end:0x0000000C
+
+mo_fighter/ft_mario/ft_mario_pump_action_helpers_e3c4.cpp:
+	.text       start:0x0000E3C4 end:0x0000E60C
+
+mo_fighter/ft_mario/ft_mario_vec3_e60c.cpp:
+	.text       start:0x0000E60C end:0x0000E61C
+
+mo_fighter/ft_mario/ft_mario_pump_action_state_e61c.cpp:
+	.text       start:0x0000E61C end:0x0000E7FC
+
+mo_fighter/ft_mario/ft_mario_module_thunk_e7fc.cpp:
+	.text       start:0x0000E7FC end:0x0000E81C
+
+mo_fighter/ft_mario/ft_mario_delete_guard_e81c.cpp:
+	.text       start:0x0000E81C end:0x0000E85C
+
+mo_fighter/ft_mario/ft_mario_global_object_e85c.cpp:
+	.text       start:0x0000E85C end:0x0000E8B4
+	.ctors      start:0x0000000C end:0x00000010
+
+mo_fighter/ft_mario/ft_mario_mantle_constructor_e8b4.cpp:
+	.text       start:0x0000E8B4 end:0x0000F9D4
+
+mo_fighter/ft_mario/ft_mario_mantle_tail_f9d4.cpp:
+	.text       start:0x0000F9D4 end:0x0000FFEC
+
+mo_fighter/ft_mario/ft_mario_returns_ffec.cpp:
+	.text       start:0x0000FFEC end:0x0000FFFC
+
+mo_fighter/ft_mario/ft_mario_global_object_fffc.cpp:
+	.text       start:0x0000FFFC end:0x00010100
+
+mo_fighter/ft_mario/ft_mario_accessors_10100.cpp:
+	.text       start:0x00010100 end:0x00010120
+
+mo_fighter/ft_mario/ft_mario_values_10120.cpp:
+	.text       start:0x00010120 end:0x00010168
+
+mo_fighter/ft_mario/ft_mario_empty_10168.cpp:
+	.text       start:0x00010168 end:0x00010174
+
+mo_fighter/ft_mario/ft_mario_init_10174.cpp:
+	.text       start:0x00010174 end:0x00010188
+
+mo_fighter/ft_mario/ft_mario_float_10188.cpp:
+	.text       start:0x00010188 end:0x000101A8
+
+mo_fighter/ft_mario/ft_mario_product_101a8.cpp:
+	.text       start:0x000101A8 end:0x000101B8
+
+mo_fighter/ft_mario/ft_mario_destructor_101b8.cpp:
+	.text       start:0x000101B8 end:0x00010214
+
+mo_fighter/ft_mario/ft_mario_flags_10214.cpp:
+	.text       start:0x00010214 end:0x00010244
+
+mo_fighter/ft_mario/ft_mario_pointer_10244.cpp:
+	.text       start:0x00010244 end:0x00010250
+
+mo_fighter/ft_mario/ft_mario_accessors_10250.cpp:
+	.text       start:0x00010250 end:0x00010280
+
+mo_fighter/ft_mario/ft_mario_virtuals_10280.cpp:
+	.text       start:0x00010280 end:0x000102D8
+
+mo_fighter/ft_mario/ft_mario_accessors_102d8.cpp:
+	.text       start:0x000102D8 end:0x00010364
+
+mo_fighter/ft_mario/ft_mario_pair_zero_10364.cpp:
+	.text       start:0x00010364 end:0x00010380
+
+mo_fighter/ft_mario/ft_mario_return_10380.cpp:
+	.text       start:0x00010380 end:0x00010388
+
+mo_fighter/ft_mario/ft_mario_pair_zero_10388.cpp:
+	.text       start:0x00010388 end:0x000103D0
+
+mo_fighter/ft_mario/ft_mario_empty_103d0.cpp:
+	.text       start:0x000103D0 end:0x000103D4
+
+mo_fighter/ft_mario/ft_mario_global_object_103d4.cpp:
+	.text       start:0x000103D4 end:0x00010480
+
+mo_fighter/ft_mario/ft_mario_thunks_10480.cpp:
+	.text       start:0x00010480 end:0x000105E0
+
+mo_fighter/ft_mario/ft_mario_pump_constructor_105e0.cpp:
+	.text       start:0x000105E0 end:0x00011E50
+
+mo_fighter/ft_mario/ft_mario_pump_article_tail_dtors_11e50.cpp:
+	.text       start:0x00011E50 end:0x000125D0
+
+mo_fighter/ft_mario/ft_mario_pump_article_resource_dtor_125d0.cpp:
+	.text       start:0x000125D0 end:0x000129B8
+
+mo_fighter/ft_mario/ft_mario_pump_article_pool_ladder_129b8.cpp:
+	.text       start:0x000129B8 end:0x00012F04
+
+mo_fighter/ft_mario/ft_mario_pump_article_small_dtors_12f04.cpp:
+	.text       start:0x00012F04 end:0x00013118
+
+mo_fighter/ft_mario/ft_mario_pump_article_spawn_setup_13118.cpp:
+	.text       start:0x00013118 end:0x00013358
+
+mo_fighter/ft_mario/ft_mario_pump_water_random_spawn_13358.cpp:
+	.text       start:0x00013358 end:0x00013550
+
+mo_fighter/ft_mario/ft_mario_pump_water_article_table_13550.cpp:
+	.text       start:0x00013550 end:0x00014124
+
+mo_fighter/ft_mario/ft_mario_return_14124.cpp:
+	.text       start:0x00014124 end:0x0001412C
+
+mo_fighter/ft_mario/ft_mario_table_accessors_1412c.cpp:
+	.text       start:0x0001412C end:0x000141A0
+
+mo_fighter/ft_mario/ft_mario_table_accessor_141a0.cpp:
+	.text       start:0x000141A0 end:0x00014284
+
+mo_fighter/ft_mario/ft_mario_thunks_14284.cpp:
+	.text       start:0x00014284 end:0x000142CC
+
+mo_fighter/ft_mario/ft_mario_pump_water_angle_142cc.cpp:
+	.text       start:0x000142CC end:0x000144D4
+
+mo_fighter/ft_mario/ft_mario_global_object_144d4.cpp:
+	.text       start:0x000144D4 end:0x0001451C
+	.ctors      start:0x00000010 end:0x00000014
+
+mo_fighter/ft_mario/ft_mario_pump_water_constructor_1451c.cpp:
+	.text       start:0x0001451C end:0x00015D54
+
+mo_fighter/ft_mario/ft_mario_pump_water_tail_dtors_15d54.cpp:
+	.text       start:0x00015D54 end:0x00016554
+
+mo_fighter/ft_mario/ft_mario_pump_water_spawn_16554.cpp:
+	.text       start:0x00016554 end:0x00016908
+
+mo_fighter/ft_mario/ft_mario_vec_16908.cpp:
+	.text       start:0x00016908 end:0x00016914
+
+mo_fighter/ft_mario/ft_mario_pump_water_model_16914.cpp:
+	.text       start:0x00016914 end:0x000169EC
+
+mo_fighter/ft_mario/ft_mario_vec_169ec.cpp:
+	.text       start:0x000169EC end:0x00016A08
+
+mo_fighter/ft_mario/ft_mario_flags_16a08.cpp:
+	.text       start:0x00016A08 end:0x00016A20
+
+mo_fighter/ft_mario/ft_mario_pump_water_kinetic_16a20.cpp:
+	.text       start:0x00016A20 end:0x00016B14
+
+mo_fighter/ft_mario/ft_mario_return_16b14.cpp:
+	.text       start:0x00016B14 end:0x00016B1C
+
+mo_fighter/ft_mario/ft_mario_empty_16b1c.cpp:
+	.text       start:0x00016B1C end:0x00016B3C
+
+mo_fighter/ft_mario/ft_mario_table_accessors_16b3c.cpp:
+	.text       start:0x00016B3C end:0x00016B7C
+
+mo_fighter/ft_mario/ft_mario_table_accessor_16b7c.cpp:
+	.text       start:0x00016B7C end:0x00016B94
+
+mo_fighter/ft_mario/ft_mario_global_object_16b94.cpp:
+	.text       start:0x00016B94 end:0x00016C40
+
+mo_fighter/ft_mario/ft_mario_thunks_16c40.cpp:
+	.text       start:0x00016C40 end:0x00016C80
+
+mo_fighter/ft_mario/ft_mario_pump_water_status_16c80.cpp:
+	.text       start:0x00016C80 end:0x00016D54
+
+mo_fighter/ft_mario/ft_mario_delete_guard_16d54.cpp:
+	.text       start:0x00016D54 end:0x00016D94
+
+mo_fighter/ft_mario/ft_mario_global_object_16d94.cpp:
+	.text       start:0x00016D94 end:0x00016DEC
+	.ctors      start:0x00000014 end:0x00000018
+
+mo_fighter/ft_mario/ft_mario_huge_flame_constructor_16dec.cpp:
+	.text       start:0x00016DEC end:0x000185F4
+
+mo_fighter/ft_mario/ft_mario_huge_flame_tail_dtors_185f4.cpp:
+	.text       start:0x000185F4 end:0x00018D74
+
+mo_fighter/ft_mario/ft_mario_huge_flame_spawn_18d74.cpp:
+	.text       start:0x00018D74 end:0x00018EC4
+
+mo_fighter/ft_mario/ft_mario_huge_flame_post_18ec4.cpp:
+	.text       start:0x00018EC4 end:0x00018F3C
+
+mo_fighter/ft_mario/ft_mario_return_18f3c.cpp:
+	.text       start:0x00018F3C end:0x00018F44
+
+mo_fighter/ft_mario/ft_mario_pump_water_tables_18f44.cpp:
+	.text       start:0x00018F44 end:0x00019048
+
+mo_fighter/ft_mario/ft_mario_thunks_19048.cpp:
+	.text       start:0x00019048 end:0x00019088
+
+mo_fighter/ft_mario/ft_mario_pump_water_runtime_19088.cpp:
+	.text       start:0x00019088 end:0x00019484
+
+mo_fighter/ft_mario/ft_mario_global_object_19484.cpp:
+	.text       start:0x00019484 end:0x000194DC
+	.ctors      start:0x00000018 end:0x0000001C
 
 mo_fighter/mo_fighter.cpp:
 	.text       start:0x000194DC end:0x00019578
